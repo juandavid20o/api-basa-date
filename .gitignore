@@ -1,10 +1,18 @@
-# Python / Flask
-**/venv/
-**/.env
-**/__pycache__/
-*.pyc
+# =====================================================================
+# 🐍 REGLAS PARA EL BACKEND (ApiRestFlaskProducts)
+# =====================================================================
+ApiRestFlaskProducts/venv/
+ApiRestFlaskProducts/.env
+ApiRestFlaskProducts/__pycache__/
+ApiRestFlaskProducts/*.pyc
 
-# Next.js / Node
-**/node_modules/
-**/.next/
-.DS_Store
+# =====================================================================
+# ⚛️ REGLAS PARA EL FRONTEND (my-app)
+# =====================================================================
+my-app/node_modules/
+my-app/.next/
+my-app/out/
+my-app/build/
+my-app/.vercel/
+my-app/.env*
+my-app/npm-debug.log*
