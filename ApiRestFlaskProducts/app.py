@@ -13,5 +13,6 @@ app.register_blueprint(products_db, url_prefix="/api/products")
 app.register_blueprint(auth_db, url_prefix="/api/auth") 
 
 if __name__ == "__main__": 
-    # Mantenemos el fix para Windows y Python 3.14
-    app.run(debug=True, use_reloader=False)
+    # Mantenemos el fix para Windows y Python 3.14 pero agregamos host='0.0.0.0'
+    # para que Flask escuche las peticiones de tu IP de red local
+    app.run(host='0.0.0.0', port=5000, debug=True, use_reloader=False)
